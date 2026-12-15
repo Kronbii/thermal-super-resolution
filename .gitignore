@@ -217,3 +217,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Downloaded benchmark datasets (TNO Image Fusion etc.), kept local
+.bench-data/
